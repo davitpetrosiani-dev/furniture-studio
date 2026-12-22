@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Furniture image placeholder">
+  <rect width="800" height="600" fill="#e7e2d7"/>
+  <path d="M0 440h800v160H0z" fill="#d5d0c4"/>
+  <rect x="190" y="220" width="420" height="210" rx="24" fill="#b4b7a8"/>
+  <rect x="220" y="185" width="360" height="110" rx="22" fill="#c5c8b9"/>
+  <rect x="220" y="410" width="28" height="80" fill="#777f70"/>
+  <rect x="552" y="410" width="28" height="80" fill="#777f70"/>
+  <text x="400" y="545" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" letter-spacing="6" fill="#68745e">FURNITURE STUDIO</text>
+</svg>

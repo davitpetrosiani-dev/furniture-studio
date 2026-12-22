@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Furniture Studio — ავეჯის კატალოგი, ოთახის დაგეგმვა და ონლაინ შეკვეთა." />
+  <meta name="theme-color" content="#f4f2ed" />
+  <title>Furniture Studio — სივრცე, რომელიც შენ გგავს</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="announcement-bar">
+    <span>გააზრებული დიზაინი · ყოველდღიური კომფორტი</span>
+    <span class="announcement-right">უფასო მიწოდება 500 ₾-ზე მეტი შეკვეთისთვის</span>
+  </div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Furniture Studio მთავარი გვერდი">
+      <span class="brand-mark">F<span>.</span></span>
+      <span class="brand-copy"><strong>FURNITURE</strong><small>STUDIO / Tbilisi</small></span>
+    </a>
+    <button class="mobile-menu-button" id="mobile-menu-button" aria-label="მენიუს გახსნა" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="მთავარი ნავიგაცია">
+      <a href="#collection" class="nav-link active">კოლექცია</a>
+      <a href="#room-studio" class="nav-link">ოთახის სტუდია</a>
+      <a href="#about" class="nav-link">ჩვენ შესახებ</a>
+    </nav>
+    <a class="header-cart" href="#checkout" aria-label="კალათა">
+      <span>კალათა</span>
+      <span class="cart-count" id="header-cart-count">0</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> ავეჯი შენი ყოველდღიურობისთვის</p>
+        <h1>სივრცე, რომელიც<br /><em>შენ გგავს.</em></h1>
+        <p class="hero-description">შეარჩიე გააზრებული დიზაინის ავეჯი, შეუხამე ფერები და შექმენი სივრცე, სადაც დაბრუნება ყოველთვის მოგინდება.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#collection">კოლექციის ნახვა <span>↗</span></a>
+          <a class="text-link" href="#room-studio">დაგეგმე ოთახი <span>→</span></a>
+        </div>
+        <div class="hero-note"><span class="note-star">✳</span><span>შერჩეული მასალები · ხანგრძლივი ხარისხი</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-wrap">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1500&q=88" alt="თანამედროვე, თბილ ფერებში მოწყობილი მისაღები ოთახი" />
+          <div class="image-caption"><span>01 / 03</span><span>THE QUIET COLLECTION</span></div>
+        </div>
+        <div class="hero-floating-card"><span class="floating-icon">✳</span><div><strong>Less, but better.</strong><small>ნაკლები ნივთი. მეტი აზრი.</small></div></div>
+        <div class="hero-vertical-label">DESIGNED FOR LIVING</div>
+      </div>
+      <div class="hero-index">01 <span>/</span> 04</div>
+    </section>
+
+    <section class="benefit-strip" aria-label="ჩვენი უპირატესობები">
+      <div><span class="benefit-icon">◌</span><span><strong>შერჩეული დიზაინი</strong><small>დროის გამოცდილი ფორმები</small></span></div>
+      <div><span class="benefit-icon">⌂</span><span><strong>შენი სივრცის დაგეგმვა</strong><small>შეადგინე საკუთარი კომპლექტი</small></span></div>
+      <div><span class="benefit-icon">♡</span><span><strong>გააზრებული არჩევანი</strong><small>მასალა, ფერი და ფუნქცია</small></span></div>
+    </section>
+
+    <section class="collection-section section-shell" id="collection">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE COLLECTION / 2026</p><h2>იპოვე შენი <em>ნივთი.</em></h2></div>
+        <p class="section-intro">ავეჯი, რომელიც სივრცეს ხასიათს სძენს. გაფილტრე კოლექცია და იპოვე შენთვის შესაფერისი დეტალები.</p>
+      </div>
+
+      <div class="filter-panel">
+        <div class="search-field"><span class="search-icon">⌕</span><input type="search" id="search-input" placeholder="მოძებნე ავეჯი..." aria-label="პროდუქტის ძიება" /></div>
+        <label class="filter-control"><span>ოთახი</span><select id="room-filter"><option value="all">ყველა ოთახი</option><option value="მისაღები">მისაღები</option><option value="საძინებელი">საძინებელი</option><option value="სამზარეულო">სამზარეულო</option><option value="სამუშაო სივრცე">სამუშაო სივრცე</option><option value="სასადილო">სასადილო</option></select></label>
+        <label class="filter-control"><span>მასალა</span><select id="material-filter"><option value="all">ყველა მასალა</option><option value="მუხა">მუხა</option><option value="კაკალი">კაკალი</option><option value="ლითონი">ლითონი</option><option value="ბამბა">ბამბა</option><option value="ბუკლე">ბუკლე</option><option value="მარმარილო">მარმარილო</option><option value="მინა">მინა</option><option value="თეთრეული">თეთრეული</option></select></label>
+        <label class="filter-control"><span>ფასი</span><select id="price-filter"><option value="all">ნებისმიერი</option><option value="0-300">0 – 300 ₾</option><option value="300-700">300 – 700 ₾</option><option value="700-1200">700 – 1 200 ₾</option><option value="1200-99999">1 200 ₾-ზე მეტი</option></select></label>
+        <label class="filter-control sort-control"><span>დალაგება</span><select id="sort-filter"><option value="featured">რჩეული</option><option value="low-high">ფასი: ზრდადობით</option><option value="high-low">ფასი: კლებადობით</option><option value="name">სახელით</option></select></label>
+        <button class="reset-filters" id="reset-filters" type="button">გასუფთავება ↺</button>
+      </div>
+
+      <div class="catalog-meta"><p id="results-count">იტვირთება კოლექცია...</p><p class="catalog-hint">აირჩიე ფერი · დაამატე ოთახში ან კალათაში</p></div>
+      <div class="product-grid" id="product-grid" aria-live="polite">
+        <div class="loading-state"><span class="loader"></span><p>კოლექცია იტვირთება...</p></div>
+      </div>
+      <div class="empty-state hidden" id="empty-state"><span>⌕</span><h3>შედეგი ვერ მოიძებნა</h3><p>შეცვალე ფილტრები ან გაასუფთავე ძიება.</p><button class="button button-outline" id="empty-reset" type="button">ყველა პროდუქტის ნახვა</button></div>
+    </section>
+
+    <section class="room-studio-section" id="room-studio">
+      <div class="room-studio-inner section-shell">
+        <div class="room-studio-heading"><p class="eyebrow eyebrow-light">YOUR SPACE / YOUR PLAN</p><h2>შექმენი ოთახი.<br /><em>იპოვე ბალანსი.</em></h2><p>შეარჩიე ავეჯი კოლექციიდან, დაამატე სასურველ ოთახს და ნახე, როგორ ნაწილდება შენი ბიუჯეტი.</p></div>
+        <div class="room-workspace">
+          <div class="room-controls">
+            <label class="dark-control"><span>აირჩიე ოთახი</span><select id="planner-room"><option value="მისაღები">მისაღები</option><option value="საძინებელი">საძინებელი</option><option value="სამზარეულო">სამზარეულო</option><option value="სამუშაო სივრცე">სამუშაო სივრცე</option><option value="სასადილო">სასადილო</option></select></label>
+            <label class="dark-control budget-input"><span>შენი ბიუჯეტი (₾)</span><input type="number" id="room-budget" min="0" step="50" value="3000" /></label>
+          </div>
+          <div class="room-board" id="room-board">
+            <div class="room-empty"><span>＋</span><strong>ოთახი ჯერ ცარიელია</strong><small>კოლექციაში აირჩიე „ოთახში დამატება“</small></div>
+          </div>
+          <div class="room-summary">
+            <div><span class="summary-label">შერჩეული ნივთები</span><strong id="room-item-count">0 ნივთი</strong></div>
+            <div><span class="summary-label">ჯამური ღირებულება</span><strong id="room-total">0 ₾</strong></div>
+            <div class="budget-progress-wrap"><div class="budget-progress-label"><span>ბიუჯეტის გამოყენება</span><strong id="budget-percent">0%</strong></div><div class="budget-track"><span id="budget-progress"></span></div><small id="budget-message">შენი ბიუჯეტი ჯერ არ გამოყენებულა.</small></div>
+          </div>
+          <div class="room-actions"><button class="button button-light" id="room-add-all" type="button">ყველას კალათაში დამატება <span>↗</span></button><button class="room-clear" id="room-clear" type="button">ოთახის გასუფთავება</button></div>
+        </div>
+      </div>
+      <div class="room-decor room-decor-one">STUDIO</div><div class="room-decor room-decor-two">✳</div>
+    </section>
+
+    <section class="checkout-section section-shell" id="checkout">
+      <div class="section-heading checkout-heading"><div><p class="eyebrow">YOUR SELECTION / CHECKOUT</p><h2>შენი არჩევანი <em>ერთ სივრცეში.</em></h2></div><p class="section-intro">მართე კალათა და დაასრულე შეკვეთა მარტივი ფორმით.</p></div>
+      <div class="checkout-layout">
+        <div class="cart-panel panel-card">
+          <div class="panel-title-row"><div><p class="eyebrow">01 / CART</p><h3>კალათა <span id="cart-title-count">(0)</span></h3></div><button class="subtle-button" id="clear-cart" type="button">გასუფთავება</button></div>
+          <div id="cart-items" class="cart-items"><div class="cart-empty"><span>♡</span><strong>კალათა ცარიელია</strong><p>დაათვალიერე კოლექცია და დაამატე სასურველი ნივთები.</p><a href="#collection" class="text-link">კოლექციაზე გადასვლა →</a></div></div>
+          <div class="cart-summary"><div><span>პროდუქტები</span><strong id="cart-subtotal">0 ₾</strong></div><div><span>მიწოდება</span><strong id="shipping-cost">0 ₾</strong></div><div class="cart-total"><span>სულ გადასახდელი</span><strong id="cart-total">0 ₾</strong></div><small>500 ₾-ზე მეტი შეკვეთისთვის მიწოდება უფასოა.</small></div>
+        </div>
+        <div class="order-panel panel-card">
+          <div class="panel-title-row"><div><p class="eyebrow">02 / DETAILS</p><h3>შეკვეთის გაფორმება</h3></div><span class="secure-mark">✳ SECURE FORM</span></div>
+          <form id="checkout-form" novalidate>
+            <div class="form-grid">
+              <label class="form-field"><span>სახელი და გვარი</span><input type="text" name="fullName" id="full-name" placeholder="მაგ. დავით პეტროსიანი" required minlength="3" /></label>
+              <label class="form-field"><span>ელფოსტა</span><input type="email" name="email" id="email" placeholder="name@example.com" required /></label>
+              <label class="form-field"><span>ტელეფონი</span><input type="tel" name="phone" id="phone" placeholder="5XX XX XX XX" required /></label>
+              <label class="form-field"><span>ქალაქი</span><select name="city" id="city" required><option value="">აირჩიე ქალაქი</option><option>თბილისი</option><option>რუსთავი</option><option>ბათუმი</option><option>ქუთაისი</option><option>სხვა</option></select></label>
+              <label class="form-field full-field"><span>მისამართი</span><input type="text" name="address" id="address" placeholder="ქუჩა, სახლის ნომერი, ბინა" required minlength="5" /></label>
+              <label class="form-field full-field"><span>შენიშვნა (არასავალდებულო)</span><textarea name="note" id="note" rows="3" placeholder="მიწოდების დამატებითი დეტალები..."></textarea></label>
+            </div>
+            <div class="form-footer"><p>შეკვეთის დადასტურება დემონსტრაციულია — რეალური გადახდა არ ხდება.</p><button class="button button-dark submit-order" type="submit">შეკვეთის დადასტურება <span>↗</span></button></div>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-image"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=85" alt="მინიმალისტური ინტერიერის დეტალი" loading="lazy" /></div>
+      <div class="about-copy"><p class="eyebrow">OUR PHILOSOPHY</p><h2>სილამაზე დეტალებშია.<br /><em>კომფორტი — ყოველდღიურობაში.</em></h2><p>Furniture Studio არის სასწავლო, ინტერაქტიული ავეჯის მაღაზიის კონცეფცია. მისი მიზანია, პროდუქტის არჩევა მხოლოდ ყიდვით არ შემოიფარგლოს — მომხმარებელმა შეძლოს საკუთარი სივრცის დაგეგმვა და ბიუჯეტის წინასწარ გათვლა.</p><a href="#collection" class="text-link">აღმოაჩინე კოლექცია <span>→</span></a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top"><span class="brand-mark">F<span>.</span></span><span class="brand-copy"><strong>FURNITURE</strong><small>STUDIO / Tbilisi</small></span></a>
+    <p>გააზრებული არჩევანი შენი სივრცისთვის.</p>
+    <span class="footer-copy">© 2026 Furniture Studio · დავით პეტროსიანი · BNSEC29-1</span>
+  </footer>
+
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <button class="back-to-top" id="back-to-top" aria-label="გვერდის თავში დაბრუნება">↑</button>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.21.0/dist/jquery.validate.min.js"></script>
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>

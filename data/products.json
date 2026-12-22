@@ -1,0 +1,291 @@
+[
+  {
+    "id": 1,
+    "name": "სერენის დივანი",
+    "category": "რბილი ავეჯი",
+    "room": "მისაღები",
+    "material": "ბუკლე",
+    "price": 1890,
+    "oldPrice": 2190,
+    "tag": "ბესტსელერი",
+    "description": "რბილი, ფართო დივანი მოხდენილი სილუეტით და მოსახსნელი ბალიშებით.",
+    "dimensions": "220 × 92 × 78 სმ",
+    "colors": [
+      { "name": "კრემისფერი", "hex": "#e6ddce", "image": "https://images.unsplash.com/photo-1540574163026-643ea20ade25?auto=format&fit=crop&w=900&q=85" },
+      { "name": "ზეთისხილისფერი", "hex": "#777b61", "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85" },
+      { "name": "ქვისფერი", "hex": "#aaa69d", "image": "https://images.unsplash.com/photo-1550254478-ead40cc54513?auto=format&fit=crop&w=900&q=85" }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "ლუნას სავარძელი",
+    "category": "სავარძელი",
+    "room": "მისაღები",
+    "material": "ბუკლე",
+    "price": 690,
+    "oldPrice": null,
+    "tag": "ახალი",
+    "description": "მომრგვალებული ფორმის სავარძელი, რომელიც მყუდრო კუთხეს ქმნის.",
+    "dimensions": "84 × 82 × 76 სმ",
+    "colors": [
+      { "name": "რძისფერი", "hex": "#e9e1d3", "image": "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=900&q=85" },
+      { "name": "თაფლისფერი", "hex": "#bd9165", "image": "https://images.unsplash.com/photo-1598300056393-4aac492f4344?auto=format&fit=crop&w=900&q=85" }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "ნორდის ყავის მაგიდა",
+    "category": "მაგიდა",
+    "room": "მისაღები",
+    "material": "მუხა",
+    "price": 420,
+    "oldPrice": 490,
+    "tag": "-14%",
+    "description": "მყარი მუხისგან დამზადებული დაბალი მაგიდა ბუნებრივი ტექსტურით.",
+    "dimensions": "110 × 60 × 38 სმ",
+    "colors": [
+      { "name": "ნატურალური მუხა", "hex": "#b99065", "image": "https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&w=900&q=85" },
+      { "name": "მუქი კაკალი", "hex": "#604737", "image": "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=900&q=85" }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "არტოს წიგნის თარო",
+    "category": "თარო",
+    "room": "მისაღები",
+    "material": "მუხა",
+    "price": 780,
+    "oldPrice": null,
+    "tag": "ხელნაკეთი",
+    "description": "ღია თაროები წიგნებისა და საყვარელი ნივთების გამოსაფენად.",
+    "dimensions": "90 × 32 × 180 სმ",
+    "colors": [
+      { "name": "ღია მუხა", "hex": "#c59c6c", "image": "https://images.unsplash.com/photo-1594620302200-9a762244a156?auto=format&fit=crop&w=900&q=85" },
+      { "name": "შავი", "hex": "#30302d", "image": "https://images.unsplash.com/photo-1591129841117-3adfd313e34f?auto=format&fit=crop&w=900&q=85" }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "მილოს საწოლი",
+    "category": "საწოლი",
+    "room": "საძინებელი",
+    "material": "მუხა",
+    "price": 1490,
+    "oldPrice": null,
+    "tag": "რჩეული",
+    "description": "დაბალი პლატფორმის საწოლი მსუბუქი ხის ჩარჩოთი.",
+    "dimensions": "160 × 200 სმ",
+    "colors": [
+      { "name": "ნატურალური", "hex": "#c29a6a", "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=85" },
+      { "name": "თეთრი", "hex": "#e8e5dc", "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=85&sat=-30" }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "აირის საწოლის ტუმბო",
+    "category": "ტუმბო",
+    "room": "საძინებელი",
+    "material": "კაკალი",
+    "price": 310,
+    "oldPrice": null,
+    "tag": null,
+    "description": "კომპაქტური ტუმბო უჯრით და თხელი მეტალის სახელურით.",
+    "dimensions": "45 × 38 × 52 სმ",
+    "colors": [
+      { "name": "კაკალი", "hex": "#76533a", "image": "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=900&q=85" },
+      { "name": "ღია მუხა", "hex": "#c5a77b", "image": "https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&w=900&q=85" }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "ელიო საწოლის სანათი",
+    "category": "განათება",
+    "room": "საძინებელი",
+    "material": "ლითონი",
+    "price": 185,
+    "oldPrice": 220,
+    "tag": "-16%",
+    "description": "თბილი, მიმართულების მქონე განათება მინიმალისტური ფორმით.",
+    "dimensions": "18 × 18 × 34 სმ",
+    "colors": [
+      { "name": "შავი", "hex": "#292b29", "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=85" },
+      { "name": "სპილენძისფერი", "hex": "#a66c48", "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=85&sat=25" }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "სოლას სასადილო მაგიდა",
+    "category": "მაგიდა",
+    "room": "სასადილო",
+    "material": "მუხა",
+    "price": 1290,
+    "oldPrice": 1450,
+    "tag": "რჩეული",
+    "description": "ექვსადგილიანი მაგიდა ფართო ზედაპირით და მყარი ფეხებით.",
+    "dimensions": "180 × 90 × 75 სმ",
+    "colors": [
+      { "name": "მუხა", "hex": "#c19a6d", "image": "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=900&q=85" },
+      { "name": "შავი", "hex": "#393a36", "image": "https://images.unsplash.com/photo-1604578762246-41134e37f9cc?auto=format&fit=crop&w=900&q=85" }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "ტალის სასადილო სკამი",
+    "category": "სკამი",
+    "room": "სასადილო",
+    "material": "ბამბა",
+    "price": 265,
+    "oldPrice": null,
+    "tag": null,
+    "description": "ერგონომიული სკამი რბილი დასაჯდომით და ხის ფეხებით.",
+    "dimensions": "48 × 54 × 82 სმ",
+    "colors": [
+      { "name": "ქვიშისფერი", "hex": "#c5b9a5", "image": "https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=900&q=85" },
+      { "name": "მუქი მწვანე", "hex": "#58644f", "image": "https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=900&q=85&sat=-20" }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "მიროს სამუშაო მაგიდა",
+    "category": "სამუშაო მაგიდა",
+    "room": "სამუშაო სივრცე",
+    "material": "კაკალი",
+    "price": 870,
+    "oldPrice": null,
+    "tag": "ახალი",
+    "description": "ფუნქციური სამუშაო მაგიდა დამალული საკაბელო სივრცით.",
+    "dimensions": "140 × 65 × 75 სმ",
+    "colors": [
+      { "name": "კაკალი", "hex": "#77543c", "image": "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&w=900&q=85" },
+      { "name": "ღია ხე", "hex": "#c4a277", "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=85" }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "კაიროს სამუშაო სკამი",
+    "category": "სკამი",
+    "room": "სამუშაო სივრცე",
+    "material": "ბამბა",
+    "price": 540,
+    "oldPrice": null,
+    "tag": null,
+    "description": "კომფორტული სამუშაო სკამი რბილი საზურგით.",
+    "dimensions": "62 × 60 × 88 სმ",
+    "colors": [
+      { "name": "ნაცრისფერი", "hex": "#999991", "image": "https://images.unsplash.com/photo-1580480055273-228ff5388ef8?auto=format&fit=crop&w=900&q=85" },
+      { "name": "შავი", "hex": "#292b2c", "image": "https://images.unsplash.com/photo-1580480055273-228ff5388ef8?auto=format&fit=crop&w=900&q=85&sat=-50" }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "ვერა იატაკის სანათი",
+    "category": "განათება",
+    "room": "მისაღები",
+    "material": "ლითონი",
+    "price": 350,
+    "oldPrice": 390,
+    "tag": "-10%",
+    "description": "იატაკის სანათი რბილი განათებით და თხელი მეტალის კონსტრუქციით.",
+    "dimensions": "32 × 32 × 150 სმ",
+    "colors": [
+      { "name": "შავი", "hex": "#292b29", "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=85" },
+      { "name": "თეთრი", "hex": "#e9e5dc", "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=85&sat=-50" }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "ელმას მარმარილოს მაგიდა",
+    "category": "გვერდითა მაგიდა",
+    "room": "მისაღები",
+    "material": "მარმარილო",
+    "price": 610,
+    "oldPrice": null,
+    "tag": "ხელნაკეთი",
+    "description": "მარმარილოს ზედაპირი და სკულპტურული ბაზა.",
+    "dimensions": "48 × 48 × 52 სმ",
+    "colors": [
+      { "name": "თეთრი", "hex": "#e8e4dc", "image": "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=900&q=85" },
+      { "name": "შავი", "hex": "#2d2e2d", "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85" }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "ლიოს სამზარეულოს თარო",
+    "category": "თარო",
+    "room": "სამზარეულო",
+    "material": "ლითონი",
+    "price": 240,
+    "oldPrice": null,
+    "tag": null,
+    "description": "კედლის თარო ჭურჭლისა და სამზარეულოს აქსესუარებისთვის.",
+    "dimensions": "72 × 22 × 48 სმ",
+    "colors": [
+      { "name": "შავი", "hex": "#292b29", "image": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=85" },
+      { "name": "თეთრი", "hex": "#e7e3da", "image": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=85&sat=-35" }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "ნორას ბარის სკამი",
+    "category": "სკამი",
+    "room": "სამზარეულო",
+    "material": "მუხა",
+    "price": 295,
+    "oldPrice": null,
+    "tag": "ახალი",
+    "description": "მაღალი სკამი მოხერხებული ფეხის საყრდენით.",
+    "dimensions": "42 × 42 × 68 სმ",
+    "colors": [
+      { "name": "მუხა", "hex": "#c29b70", "image": "https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=900&q=85" },
+      { "name": "კაკალი", "hex": "#725139", "image": "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=900&q=85" }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "სეიას კედლის სარკე",
+    "category": "დეკორი",
+    "room": "საძინებელი",
+    "material": "მინა",
+    "price": 195,
+    "oldPrice": 230,
+    "tag": "-15%",
+    "description": "ორგანული ფორმის სარკე თხელი ჩარჩოთი.",
+    "dimensions": "60 × 90 სმ",
+    "colors": [
+      { "name": "ბუნებრივი", "hex": "#c7b69e", "image": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=85" },
+      { "name": "შავი", "hex": "#292b29", "image": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=85&sat=-45" }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "აირას თეთრეულის პუფი",
+    "category": "პუფი",
+    "room": "მისაღები",
+    "material": "თეთრეული",
+    "price": 275,
+    "oldPrice": null,
+    "tag": null,
+    "description": "მრავალფუნქციური პუფი ბუნებრივი ქსოვილის ზედაპირით.",
+    "dimensions": "55 × 55 × 42 სმ",
+    "colors": [
+      { "name": "ქვიშისფერი", "hex": "#c7b9a5", "image": "https://images.unsplash.com/photo-1598300056393-4aac492f4344?auto=format&fit=crop&w=900&q=85" },
+      { "name": "ზეთისხილისფერი", "hex": "#6d7457", "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85" }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "ალბას კონსოლი",
+    "category": "კონსოლი",
+    "room": "მისაღები",
+    "material": "კაკალი",
+    "price": 980,
+    "oldPrice": null,
+    "tag": "რჩეული",
+    "description": "ელეგანტური კონსოლი შემოსასვლელისა და მისაღებისთვის.",
+    "dimensions": "120 × 35 × 78 სმ",
+    "colors": [
+      { "name": "კაკალი", "hex": "#76533a", "image": "https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=900&q=85" },
+      { "name": "მუხა", "hex": "#c8a477", "image": "https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&w=900&q=85" }
+    ]
+  }
+]
