@@ -164,12 +164,23 @@ function bindStaticEvents() {
   $("#mobile-menu-button").on("click", function () {
     const expanded = $(this).attr("aria-expanded") === "true";
     $(this).attr("aria-expanded", String(!expanded));
-    $("#main-nav").stop(true, true).slideToggle(180);
+    $(this).attr("aria-label", expanded ? "მენიუს გახსნა" : "მენიუს დახურვა");
+    $("#main-nav").stop(true, true).slideToggle(180, function () {
+      // Keep the navigation as a flex container after jQuery finishes its animation.
+      if ($(this).is(":visible")) $(this).css("display", "flex");
+    });
   });
   $("#main-nav a").on("click", () => {
     if (window.matchMedia("(max-width: 760px)").matches) {
       $("#main-nav").stop(true, true).slideUp(150);
-      $("#mobile-menu-button").attr("aria-expanded", "false");
+      $("#mobile-menu-button").attr({ "aria-expanded": "false", "aria-label": "მენიუს გახსნა" });
+    }
+  });
+  // Clear the mobile menu's inline display value when returning to desktop width.
+  $(window).on("resize", () => {
+    if (window.matchMedia("(min-width: 761px)").matches) {
+      $("#main-nav").stop(true, true).css("display", "");
+      $("#mobile-menu-button").attr({ "aria-expanded": "false", "aria-label": "მენიუს გახსნა" });
     }
   });
 
